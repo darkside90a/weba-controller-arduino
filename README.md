@@ -1,7 +1,7 @@
 # weba-controller-arduino
 Webasto Thermo Top V diesel parking heater controller based on Arduino Mega
 
-I have been looking for a simple way to use my car's TT-V occationally as a parking heater.<br>
+I have been looking for a simple way to occationally use my car's TT-V as a parking heater.<br>
 Normally, is only a CAN-bus controlled auxiliary heater.<br>
 A cable from the TT-V's W-bus outlet has been routed to the OBD2 connector's pin 7 (K-line) a long time ago, and I can control it via the Thermo Test sw. That solution is a bit cumbersome.
 
