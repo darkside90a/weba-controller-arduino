@@ -17,6 +17,7 @@ Parts printed in PETG, 0.2 layer height, 40% infill.
 Only minor manual mods are made vs the original design. If printed again, I would consider making the bottom/top walls thicker.<br>
 
 Other design details are found in the schematic (weba-controller-arduino.pdf)<br>
+Use at your own risk.<br>
 Enjoy!<br><br>
 
 When this project was finished, I was struck by an idea:<br>
